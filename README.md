@@ -22,12 +22,12 @@ Please download it from the link above and place `creditcard.csv` in the project
 
 * V1 to V28 → Anonymized numerical features
 * `Time` → Time elapsed between transactions
-* `Amount` → Transaction amount
+* `Amount` → Transaction amount.
 
 ### 🎯 Target Variable:
 
 * `0` → Normal transaction
-* `1` → Fraudulent transaction
+* `1` → Fraudulent transaction.
 
 ---
 
